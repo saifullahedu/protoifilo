@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Alex Morgan – Full-Stack Developer</title>
+  <meta name="claude:search"
+    content="Personal portfolio website for a full-stack developer built with only HTML and CSS. Visitors read a short intro, filter and expand project case studies, see skills and an experience timeline, and find contact links. Editorial look with a large name that gets bolder on hover, light and dark themes. Similar to a developer or designer portfolio template.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=IBM+Plex+Sans:wght@400;500&display=swap"
+    rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="logo" href="#top">Alex Morgan</a>
+      <nav aria-label="Main">
+        <a class="hide-sm" href="#work">Work</a>
+        <a class="hide-sm" href="#skills">Skills</a>
+        <a class="hide-sm" href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+        <label class="theme"><input class="sr" type="checkbox" id="flip"></label>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="wrap hero">
+      <h1 class="name" aria-label="Alex Morgan"><span aria-hidden="true">A</span><span aria-hidden="true">l</span><span
+          aria-hidden="true">e</span><span aria-hidden="true">x</span><br><em><span aria-hidden="true">M</span><span
+            aria-hidden="true">o</span><span aria-hidden="true">r</span><span aria-hidden="true">g</span><span
+            aria-hidden="true">a</span><span aria-hidden="true">n</span></em></h1>
+      <p class="lede">I’m a <strong>full-stack developer</strong> who builds fast, accessible web products, from the
+        database to the last pixel. Based in New York.</p>
+      <div class="cta">
+        <a class="btn primary" href="#work">See my work</a>
+        <a class="btn" href="mailto:hello@example.com">Email me</a>
+      </div>
+      <p class="status"><span class="dot" aria-hidden="true"></span>Open to new projects from January</p>
+    </div>
+
+    <section id="work">
+      <div class="wrap">
+        <h2>Selected work</h2>
+        <p class="sub">Select a project to read what I built, why, and what changed.</p>
+
+        <input class="sr" type="radio" name="f" id="f-all" checked>
+        <input class="sr" type="radio" name="f" id="f-web">
+        <input class="sr" type="radio" name="f" id="f-mobile">
+        <input class="sr" type="radio" name="f" id="f-tools">
+        <div class="filters" role="group" aria-label="Filter projects">
+          <label for="f-all">All</label>
+          <label for="f-web">Web apps</label>
+          <label for="f-mobile">Mobile</label>
+          <label for="f-tools">Developer tools</label>
+        </div>
+
+        <ul class="projects">
+          <li class="proj web">
+            <details>
+              <summary>
+                <h3>Ledgerly<span class="plus" aria-hidden="true">+</span></h3><span class="year">2025</span><span
+                  class="meta">Finance dashboard for freelancers</span>
+              </summary>
+              <div class="detail">
+                <p>Freelancers were tracking invoices in spreadsheets and missing payments. I built a dashboard that
+                  syncs with their bank, flags late invoices and drafts reminders.</p>
+                <div class="stats">
+                  <div><b>12k</b><span>active users</span></div>
+                  <div><b>-38%</b><span>late payments</span></div>
+                  <div><b>99.9%</b><span>uptime</span></div>
+                </div>
+                <ul class="tags">
+                  <li>Next.js</li>
+                  <li>PostgreSQL</li>
+                  <li>Stripe</li>
+                </ul>
+                <div class="links"><a href="#contact">Live site</a><a href="#contact">Case study</a></div>
+              </div>
+            </details>
+          </li>
+
+          <li class="proj mobile">
+            <details>
+              <summary>
+                <h3>Trailhead<span class="plus" aria-hidden="true">+</span></h3><span class="year">2024</span><span
+                  class="meta">Offline hiking maps app</span>
+              </summary>
+              <div class="detail">
+                <p>Hikers lose signal exactly when they need maps. Trailhead downloads regions in the background and
+                  keeps routes, elevation and weather available offline.</p>
+                <div class="stats">
+                  <div><b>4.8</b><span>App Store rating</span></div>
+                  <div><b>85k</b><span>downloads</span></div>
+                </div>
+                <ul class="tags">
+                  <li>React Native</li>
+                  <li>SQLite</li>
+                  <li>Mapbox</li>
+                </ul>
+                <div class="links"><a href="#contact">App Store</a><a href="#contact">Case study</a></div>
+              </div>
+            </details>
+          </li>
+
+          <li class="proj tools">
+            <details>
+              <summary>
+                <h3>Pinpoint<span class="plus" aria-hidden="true">+</span></h3><span class="year">2024</span><span
+                  class="meta">CLI that finds slow database queries</span>
+              </summary>
+              <div class="detail">
+                <p>A command-line tool that reads your Postgres logs, groups similar queries and shows which ones cost
+                  the most. Open source, with a clear fix suggestion for each.</p>
+                <div class="stats">
+                  <div><b>2.1k</b><span>GitHub stars</span></div>
+                  <div><b>40+</b><span>contributors</span></div>
+                </div>
+                <ul class="tags">
+                  <li>Rust</li>
+                  <li>PostgreSQL</li>
+                </ul>
+                <div class="links"><a href="https://github.com/" rel="noopener">GitHub</a><a href="#contact">Docs</a>
+                </div>
+              </div>
+            </details>
+          </li>
+
+          <li class="proj web">
+            <details>
+              <summary>
+                <h3>Harbor<span class="plus" aria-hidden="true">+</span></h3><span class="year">2022</span><span
+                  class="meta">Booking platform for small studios</span>
+              </summary>
+              <div class="detail">
+                <p>Yoga and pottery studios needed online booking without a monthly fee they couldn’t justify. Harbor
+                  handles classes, waitlists and payments with simple pricing.</p>
+                <div class="stats">
+                  <div><b>200k</b><span>monthly visitors</span></div>
+                  <div><b>310</b><span>studios</span></div>
+                </div>
+                <ul class="tags">
+                  <li>React</li>
+                  <li>Node.js</li>
+                  <li>AWS</li>
+                </ul>
+                <div class="links"><a href="#contact">Live site</a></div>
+              </div>
+            </details>
+          </li>
+
+          <li class="proj tools">
+            <details>
+              <summary>
+                <h3>Tidy Tokens<span class="plus" aria-hidden="true">+</span></h3><span class="year">2022</span><span
+                  class="meta">Design tokens sync for Figma and code</span>
+              </summary>
+              <div class="detail">
+                <p>A small plugin and package that keep colors, type and spacing identical in Figma and the codebase, so
+                  designers and developers stop correcting each other.</p>
+                <div class="stats">
+                  <div><b>900</b><span>weekly installs</span></div>
+                </div>
+                <ul class="tags">
+                  <li>TypeScript</li>
+                  <li>Figma API</li>
+                </ul>
+                <div class="links"><a href="#contact">npm</a><a href="https://github.com/" rel="noopener">GitHub</a>
+                </div>
+              </div>
+            </details>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <h2>What I work with</h2>
+        <p class="sub">Tools I reach for daily, and the ones I’m still learning.</p>
+        <div class="skills">
+          <div>
+            <h3>Front end</h3>
+            <ul>
+              <li>TypeScript</li>
+              <li>React and Next.js</li>
+              <li>CSS and design systems</li>
+              <li>Accessibility (WCAG 2.2)</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Back end</h3>
+            <ul>
+              <li>Node.js and Python</li>
+              <li>PostgreSQL and Redis</li>
+              <li>REST and GraphQL APIs</li>
+              <li>Queues and background jobs</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Infrastructure</h3>
+            <ul>
+              <li>AWS and Docker</li>
+              <li>CI/CD with GitHub Actions</li>
+              <li>Observability and alerting</li>
+              <li>Performance budgets</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Currently learning</h3>
+            <ul>
+              <li>Rust</li>
+              <li>WebGPU</li>
+              <li>Local-first sync</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap">
+        <h2>Experience</h2>
+        <p class="sub">Most recent first.</p>
+        <ol class="tl">
+          <li><time>2023 to now</time>
+            <h3>Senior Engineer, Northwind Labs</h3>
+            <p>Lead a team of five building the customer dashboard used by 40,000 accounts. Cut median page load from
+              3.1 s to 1.2 s.</p>
+          </li>
+          <li><time>2020 to 2023</time>
+            <h3>Full-Stack Developer, Brightside</h3>
+            <p>Shipped the booking platform from prototype to 200,000 monthly users and introduced the company’s first
+              automated test suite.</p>
+          </li>
+          <li><time>2018 to 2020</time>
+            <h3>Junior Developer, Pixel &amp; Co.</h3>
+            <p>Built marketing sites and email systems for 30+ clients.</p>
+          </li>
+          <li><time>2014 to 2018</time>
+            <h3>B.S. Computer Science, SUNY</h3>
+            <p>Graduated with honors. Teaching assistant for Data Structures.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="wrap">
+        <h2>Let’s build something.</h2>
+        <p class="sub">The fastest way to reach me is email. I reply within two working days.</p>
+        <a class="mail" href="mailto:hello@example.com">hello@example.com</a>
+        <ul class="social">
+          <li><a href="https://github.com/" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://x.com/" rel="noopener">X</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 Alex Morgan. Built by hand with only HTML and CSS.</div>
+  </footer>
+</body>
+
+</html>
